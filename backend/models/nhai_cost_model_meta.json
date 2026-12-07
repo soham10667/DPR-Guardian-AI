@@ -1,0 +1,117 @@
+{
+  "trained": true,
+  "source_workbook": "Cost Estimate - Road works (R4) (15.09.2026).xlsx",
+  "training_samples": 130,
+  "ra_benchmark_items": 165,
+  "sheets_covered": [
+    "ABS Breast Wall",
+    "ABS Light",
+    "ABS Retaining",
+    "ABS Retaining.",
+    "ABS Toe Wall",
+    "ABS-Re wall",
+    "ABS. OF FURNITURE",
+    "Abs-Bus Bay",
+    "Abs-Drain",
+    "Abs-Furniture",
+    "Abs-Junction",
+    "Abs-Lighting",
+    "Abs-MCW(RE)",
+    "Abs-Misc",
+    "Abs-SR(RE)",
+    "Abs-Toll"
+  ],
+  "training_outliers_detected": 8,
+  "unit_stats": {
+    "hectare": {
+      "count": 2,
+      "median_rate": 41599.0,
+      "p95_rate": 41599.0
+    },
+    "cum": {
+      "count": 52,
+      "median_rate": 1811.39,
+      "p95_rate": 9409.06
+    },
+    "sqmt": {
+      "count": 11,
+      "median_rate": 275.0,
+      "p95_rate": 16545.0
+    },
+    "sqm": {
+      "count": 13,
+      "median_rate": 89.0,
+      "p95_rate": 11271.4
+    },
+    "nos.": {
+      "count": 2,
+      "median_rate": 30208.0,
+      "p95_rate": 51995.2
+    },
+    "nos": {
+      "count": 22,
+      "median_rate": 10339.0,
+      "p95_rate": 741506.82
+    },
+    "rmt": {
+      "count": 6,
+      "median_rate": 2684.28,
+      "p95_rate": 3835.31
+    },
+    "liters": {
+      "count": 1,
+      "median_rate": 20.0,
+      "p95_rate": 20.0
+    },
+    "mtr": {
+      "count": 2,
+      "median_rate": 6135.0,
+      "p95_rate": 8641.5
+    },
+    "mt": {
+      "count": 5,
+      "median_rate": 86052.06,
+      "p95_rate": 147700.0
+    },
+    "unit": {
+      "count": 1,
+      "median_rate": 187382.0,
+      "p95_rate": 187382.0
+    },
+    "no.": {
+      "count": 3,
+      "median_rate": 29093.64,
+      "p95_rate": 286247.36
+    },
+    "meter": {
+      "count": 1,
+      "median_rate": 2451.0,
+      "p95_rate": 2451.0
+    },
+    "kg": {
+      "count": 1,
+      "median_rate": 84387.19,
+      "p95_rate": 84387.19
+    },
+    "no": {
+      "count": 1,
+      "median_rate": 156.0,
+      "p95_rate": 156.0
+    },
+    "3": {
+      "count": 4,
+      "median_rate": 5.0,
+      "p95_rate": 5.85
+    },
+    "metre": {
+      "count": 1,
+      "median_rate": 12957.16,
+      "p95_rate": 12957.16
+    },
+    "sq.m.": {
+      "count": 2,
+      "median_rate": 550.25,
+      "p95_rate": 569.38
+    }
+  }
+}
